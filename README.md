@@ -4,7 +4,7 @@ A learning-by-building project: basic Python implementations of time-series
 models, following Walter Enders' *Applied Econometric Time Series* (4th ed.),
 Chapters 1-4.
 
-I built this while studying time-series econometrics. Each notebook is
+I built this while studying time series. Each notebook is
 self-contained and follows the same structure:
 
 **Concept → Intuition → Math → Implementation → Results → Takeaways**
@@ -15,7 +15,7 @@ reading about them.
 ## About this repo
 
 I wrote these notebooks while working through Enders' *Applied Econometric
-Time Series* during my time-series course in the sixth semester. Most were coded
+Time Series* during my Time Series Analysis course in the sixth semester. Most were coded
 alongside the readings and lectures, then tidied up and uploaded together recently, when I went back to the material. 
 
 ## Notebooks
